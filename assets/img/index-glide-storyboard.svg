@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="700" viewBox="0 0 1600 700" role="img">
+<rect width="1600" height="700" fill="#FFF7D6"/>
+<line x1="1515" y1="-31" x2="1403" y2="-72" stroke="#F59E0B" stroke-width="2" opacity="0.55"/><line x1="1524" y1="-48" x2="1422" y2="-111" stroke="#F59E0B" stroke-width="2" opacity="0.55"/><line x1="1535" y1="-63" x2="1449" y2="-146" stroke="#F59E0B" stroke-width="2" opacity="0.55"/><line x1="1550" y1="-75" x2="1483" y2="-174" stroke="#F59E0B" stroke-width="2" opacity="0.55"/><line x1="1566" y1="-83" x2="1521" y2="-195" stroke="#F59E0B" stroke-width="2" opacity="0.55"/><line x1="1584" y1="-89" x2="1564" y2="-207" stroke="#F59E0B" stroke-width="2" opacity="0.55"/><line x1="1603" y1="-90" x2="1607" y2="-210" stroke="#F59E0B" stroke-width="2" opacity="0.55"/><line x1="1622" y1="-87" x2="1651" y2="-204" stroke="#F59E0B" stroke-width="2" opacity="0.55"/><line x1="1639" y1="-81" x2="1692" y2="-189" stroke="#F59E0B" stroke-width="2" opacity="0.55"/><circle cx="1600" cy="0" r="72" fill="#F59E0B"/><circle cx="1600" cy="0" r="46" fill="#1C1917"/><line x1="0" y1="96" x2="1600" y2="96" stroke="#78350F" stroke-width="1" opacity="0.4"/>
+<text x="64" y="52" font-family="'IBM Plex Mono', ui-monospace, monospace" font-size="15" letter-spacing="1.5" fill="#78350F" text-anchor="start" font-weight="700">FIG 07.1 — INDEX GLIDE · STORYBOARD</text>
+<rect x="64" y="130" width="340" height="380" fill="#FDE68A" stroke="#1C1917" stroke-width="1.5"/>
+<text x="80" y="168" font-family="'IBM Plex Mono', ui-monospace, monospace" font-size="13" letter-spacing="1.5" fill="#78350F" text-anchor="start" font-weight="700">FRAME 1 · 00:00</text>
+<rect x="80" y="200" width="308" height="18" fill="#FFF7D6" stroke="#1C1917" stroke-width="1"/>
+<rect x="80" y="200" width="60" height="18" fill="#78350F"/>
+<circle cx="234" cy="380" r="34" fill="#F59E0B"/><circle cx="246" cy="370" r="21" fill="#1C1917"/><circle cx="234" cy="380" r="34" fill="none" stroke="#1C1917" stroke-width="4"/>
+<text x="80" y="480" font-family="'IBM Plex Mono', ui-monospace, monospace" font-size="13" letter-spacing="1.5" fill="#1C1917" text-anchor="start" font-weight="700">MARK ENTERS</text>
+<rect x="436" y="130" width="340" height="380" fill="#FDE68A" stroke="#1C1917" stroke-width="1.5"/>
+<text x="452" y="168" font-family="'IBM Plex Mono', ui-monospace, monospace" font-size="13" letter-spacing="1.5" fill="#78350F" text-anchor="start" font-weight="700">FRAME 2 · 00:01</text>
+<rect x="452" y="200" width="308" height="18" fill="#FFF7D6" stroke="#1C1917" stroke-width="1"/>
+<rect x="452" y="200" width="140" height="18" fill="#78350F"/>
+<circle cx="606" cy="380" r="34" fill="#F59E0B"/><circle cx="618" cy="370" r="21" fill="#1C1917"/><circle cx="606" cy="380" r="34" fill="none" stroke="#1C1917" stroke-width="4"/>
+<text x="452" y="480" font-family="'IBM Plex Mono', ui-monospace, monospace" font-size="13" letter-spacing="1.5" fill="#1C1917" text-anchor="start" font-weight="700">MANTRA LANDS</text>
+<rect x="808" y="130" width="340" height="380" fill="#FDE68A" stroke="#1C1917" stroke-width="1.5"/>
+<text x="824" y="168" font-family="'IBM Plex Mono', ui-monospace, monospace" font-size="13" letter-spacing="1.5" fill="#78350F" text-anchor="start" font-weight="700">FRAME 3 · 00:02</text>
+<rect x="824" y="200" width="308" height="18" fill="#FFF7D6" stroke="#1C1917" stroke-width="1"/>
+<rect x="824" y="200" width="220" height="18" fill="#78350F"/>
+<circle cx="978" cy="380" r="34" fill="#F59E0B"/><circle cx="990" cy="370" r="21" fill="#1C1917"/><circle cx="978" cy="380" r="34" fill="none" stroke="#1C1917" stroke-width="4"/>
+<text x="824" y="480" font-family="'IBM Plex Mono', ui-monospace, monospace" font-size="13" letter-spacing="1.5" fill="#1C1917" text-anchor="start" font-weight="700">INDEX GLIDES</text>
+<rect x="1180" y="130" width="340" height="380" fill="#FDE68A" stroke="#1C1917" stroke-width="1.5"/>
+<text x="1196" y="168" font-family="'IBM Plex Mono', ui-monospace, monospace" font-size="13" letter-spacing="1.5" fill="#78350F" text-anchor="start" font-weight="700">FRAME 4 · 00:03</text>
+<rect x="1196" y="200" width="308" height="18" fill="#FFF7D6" stroke="#1C1917" stroke-width="1"/>
+<rect x="1196" y="200" width="300" height="18" fill="#78350F"/>
+<circle cx="1350" cy="380" r="34" fill="#F59E0B"/><circle cx="1362" cy="370" r="21" fill="#1C1917"/><circle cx="1350" cy="380" r="34" fill="none" stroke="#1C1917" stroke-width="4"/>
+<text x="1196" y="480" font-family="'IBM Plex Mono', ui-monospace, monospace" font-size="13" letter-spacing="1.5" fill="#1C1917" text-anchor="start" font-weight="700">LOCKUP HOLDS</text>
+<text x="64" y="580" font-family="'IBM Plex Mono', ui-monospace, monospace" font-size="13" letter-spacing="1.5" fill="#78350F" text-anchor="start" font-weight="700">RULE — THE GLIDE IS ONE CONTINUOUS MOVE: 0.6 S, NO CUTS, NO JUMPS.</text>
+<text x="64" y="640" font-family="'IBM Plex Mono', ui-monospace, monospace" font-size="13" letter-spacing="1.5" fill="#57534E" text-anchor="start" font-weight="400">MOTION EASES OUT; THE LOCKUP NEVER MOVES FASTER THAN THE EYE CAN FOLLOW.</text>
+<text x="64" y="684" font-family="'IBM Plex Mono', ui-monospace, monospace" font-size="12" letter-spacing="1.5" fill="#57534E">SOLARUN® — ZENITH. · ONE RULE PER DIAGRAM</text>
+</svg>

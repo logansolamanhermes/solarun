@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1100" viewBox="0 0 1600 1100" role="img">
+<rect width="1600" height="1100" fill="#FFF7D6"/>
+<line x1="1515" y1="-31" x2="1403" y2="-72" stroke="#F59E0B" stroke-width="2" opacity="0.55"/><line x1="1524" y1="-48" x2="1422" y2="-111" stroke="#F59E0B" stroke-width="2" opacity="0.55"/><line x1="1535" y1="-63" x2="1449" y2="-146" stroke="#F59E0B" stroke-width="2" opacity="0.55"/><line x1="1550" y1="-75" x2="1483" y2="-174" stroke="#F59E0B" stroke-width="2" opacity="0.55"/><line x1="1566" y1="-83" x2="1521" y2="-195" stroke="#F59E0B" stroke-width="2" opacity="0.55"/><line x1="1584" y1="-89" x2="1564" y2="-207" stroke="#F59E0B" stroke-width="2" opacity="0.55"/><line x1="1603" y1="-90" x2="1607" y2="-210" stroke="#F59E0B" stroke-width="2" opacity="0.55"/><line x1="1622" y1="-87" x2="1651" y2="-204" stroke="#F59E0B" stroke-width="2" opacity="0.55"/><line x1="1639" y1="-81" x2="1692" y2="-189" stroke="#F59E0B" stroke-width="2" opacity="0.55"/><circle cx="1600" cy="0" r="72" fill="#F59E0B"/><circle cx="1600" cy="0" r="46" fill="#1C1917"/><line x1="0" y1="96" x2="1600" y2="96" stroke="#78350F" stroke-width="1" opacity="0.4"/>
+<text x="64" y="52" font-family="'IBM Plex Mono', ui-monospace, monospace" font-size="15" letter-spacing="1.5" fill="#78350F" text-anchor="start" font-weight="700">FIG 08.1 — APPAREL &amp; LABELING · EXPLODED VIEW</text>
+<rect x="560" y="220" width="480" height="620" fill="#FDE68A" stroke="#1C1917" stroke-width="2"/>
+<text x="800" y="540" font-family="'IBM Plex Mono', ui-monospace, monospace" font-size="40" letter-spacing="1.5" fill="#1C1917" text-anchor="middle" font-weight="700">SOLARUN</text>
+<text x="800" y="580" font-family="'IBM Plex Mono', ui-monospace, monospace" font-size="20" letter-spacing="1.5" fill="#78350F" text-anchor="middle" font-weight="700">ZENITH.</text>
+<rect x="1180" y="276" width="330" height="52" fill="#FFF7D6" stroke="#1C1917" stroke-width="1.5"/>
+<text x="1192" y="308" font-family="'IBM Plex Mono', ui-monospace, monospace" font-size="12.5" letter-spacing="1.5" fill="#1C1917" text-anchor="start" font-weight="700">UV-INDEX WOVEN NECK LABEL — HEAT-SET, 40 MM</text>
+<line x1="1180" y1="302" x2="1040" y2="340" stroke="#78350F" stroke-width="1.5"/>
+<circle cx="1040" cy="340" r="5" fill="#78350F"/>
+<rect x="1180" y="406" width="330" height="52" fill="#FFF7D6" stroke="#1C1917" stroke-width="1.5"/>
+<text x="1192" y="438" font-family="'IBM Plex Mono', ui-monospace, monospace" font-size="12.5" letter-spacing="1.5" fill="#1C1917" text-anchor="start" font-weight="700">NECK RIBBON — MANTRA REPEAT</text>
+<line x1="1180" y1="432" x2="1040" y2="470" stroke="#78350F" stroke-width="1.5"/>
+<circle cx="1040" cy="470" r="5" fill="#78350F"/>
+<rect x="1180" y="536" width="330" height="52" fill="#FFF7D6" stroke="#1C1917" stroke-width="1.5"/>
+<text x="1192" y="568" font-family="'IBM Plex Mono', ui-monospace, monospace" font-size="12.5" letter-spacing="1.5" fill="#1C1917" text-anchor="start" font-weight="700">CARE + SIZE — MONO 8 PT</text>
+<line x1="1180" y1="562" x2="1040" y2="600" stroke="#78350F" stroke-width="1.5"/>
+<circle cx="1040" cy="600" r="5" fill="#78350F"/>
+<rect x="1180" y="666" width="330" height="52" fill="#FFF7D6" stroke="#1C1917" stroke-width="1.5"/>
+<text x="1192" y="698" font-family="'IBM Plex Mono', ui-monospace, monospace" font-size="12.5" letter-spacing="1.5" fill="#1C1917" text-anchor="start" font-weight="700">HEM BADGE — WOVEN, EDGE-STITCHED</text>
+<line x1="1180" y1="692" x2="1040" y2="730" stroke="#78350F" stroke-width="1.5"/>
+<circle cx="1040" cy="730" r="5" fill="#78350F"/>
+<text x="64" y="900" font-family="'IBM Plex Mono', ui-monospace, monospace" font-size="13" letter-spacing="1.5" fill="#78350F" text-anchor="start" font-weight="700">RULE — EVERY LABEL CARRIES ONE JOB. IF IT NEEDS TWO, IT IS TWO LABELS.</text>
+<text x="64" y="940" font-family="'IBM Plex Mono', ui-monospace, monospace" font-size="13" letter-spacing="1.5" fill="#57534E" text-anchor="start" font-weight="400">PLACEMENT TOLERANCE ±2 MM · STITCH COLOUR MATCHES THE GARMENT, NEVER THE ACCENT.</text>
+<text x="64" y="1084" font-family="'IBM Plex Mono', ui-monospace, monospace" font-size="12" letter-spacing="1.5" fill="#57534E">SOLARUN® — ZENITH. · ONE RULE PER DIAGRAM</text>
+</svg>

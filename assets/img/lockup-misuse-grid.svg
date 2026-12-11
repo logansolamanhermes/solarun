@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900" role="img">
+<rect width="1600" height="900" fill="#FFF7D6"/>
+<line x1="1515" y1="-31" x2="1403" y2="-72" stroke="#F59E0B" stroke-width="2" opacity="0.55"/><line x1="1524" y1="-48" x2="1422" y2="-111" stroke="#F59E0B" stroke-width="2" opacity="0.55"/><line x1="1535" y1="-63" x2="1449" y2="-146" stroke="#F59E0B" stroke-width="2" opacity="0.55"/><line x1="1550" y1="-75" x2="1483" y2="-174" stroke="#F59E0B" stroke-width="2" opacity="0.55"/><line x1="1566" y1="-83" x2="1521" y2="-195" stroke="#F59E0B" stroke-width="2" opacity="0.55"/><line x1="1584" y1="-89" x2="1564" y2="-207" stroke="#F59E0B" stroke-width="2" opacity="0.55"/><line x1="1603" y1="-90" x2="1607" y2="-210" stroke="#F59E0B" stroke-width="2" opacity="0.55"/><line x1="1622" y1="-87" x2="1651" y2="-204" stroke="#F59E0B" stroke-width="2" opacity="0.55"/><line x1="1639" y1="-81" x2="1692" y2="-189" stroke="#F59E0B" stroke-width="2" opacity="0.55"/><circle cx="1600" cy="0" r="72" fill="#F59E0B"/><circle cx="1600" cy="0" r="46" fill="#1C1917"/><line x1="0" y1="96" x2="1600" y2="96" stroke="#78350F" stroke-width="1" opacity="0.4"/>
+<text x="64" y="52" font-family="'IBM Plex Mono', ui-monospace, monospace" font-size="15" letter-spacing="1.5" fill="#78350F" text-anchor="start" font-weight="700">FIG 02.3 — LOCKUP MISUSE · SIX VIOLATIONS</text>
+<rect x="64" y="130" width="440" height="300" fill="#FDE68A" stroke="#1C1917" stroke-width="1.5"/>
+<g transform="translate(284 260) scale(1.6,0.75) translate(-284 -260)"><circle cx="284" cy="260" r="42" fill="#F59E0B"/><circle cx="298" cy="247" r="26" fill="#1C1917"/><circle cx="284" cy="260" r="42" fill="none" stroke="#1C1917" stroke-width="4"/></g>
+<line x1="78" y1="144" x2="118" y2="184" stroke="#B3402E" stroke-width="6"/>
+<line x1="118" y1="144" x2="78" y2="184" stroke="#B3402E" stroke-width="6"/>
+<text x="84" y="408" font-family="'IBM Plex Mono', ui-monospace, monospace" font-size="14" letter-spacing="1.5" fill="#B3402E" text-anchor="start" font-weight="700">DO NOT — STRETCHED</text>
+<rect x="544" y="130" width="440" height="300" fill="#FDE68A" stroke="#1C1917" stroke-width="1.5"/>
+<g opacity="1"><circle cx="764" cy="260" r="42" fill="#F59E0B"/><circle cx="778" cy="247" r="26" fill="#7C3AED"/><circle cx="764" cy="260" r="42" fill="none" stroke="#7C3AED" stroke-width="4"/></g>
+<line x1="558" y1="144" x2="598" y2="184" stroke="#B3402E" stroke-width="6"/>
+<line x1="598" y1="144" x2="558" y2="184" stroke="#B3402E" stroke-width="6"/>
+<text x="564" y="408" font-family="'IBM Plex Mono', ui-monospace, monospace" font-size="14" letter-spacing="1.5" fill="#B3402E" text-anchor="start" font-weight="700">DO NOT — RECOLOURED</text>
+<rect x="1024" y="130" width="440" height="300" fill="#FDE68A" stroke="#1C1917" stroke-width="1.5"/>
+<g transform="rotate(18 1244 260)"><circle cx="1244" cy="260" r="42" fill="#F59E0B"/><circle cx="1258" cy="247" r="26" fill="#1C1917"/><circle cx="1244" cy="260" r="42" fill="none" stroke="#1C1917" stroke-width="4"/></g>
+<line x1="1038" y1="144" x2="1078" y2="184" stroke="#B3402E" stroke-width="6"/>
+<line x1="1078" y1="144" x2="1038" y2="184" stroke="#B3402E" stroke-width="6"/>
+<text x="1044" y="408" font-family="'IBM Plex Mono', ui-monospace, monospace" font-size="14" letter-spacing="1.5" fill="#B3402E" text-anchor="start" font-weight="700">DO NOT — ROTATED 18°</text>
+<rect x="64" y="470" width="440" height="300" fill="#FDE68A" stroke="#1C1917" stroke-width="1.5"/>
+<g><clipPath id="cr3"><rect x="64" y="470" width="220" height="300"/></clipPath><g clip-path="url(#cr3)"><circle cx="284" cy="600" r="42" fill="#F59E0B"/><circle cx="298" cy="587" r="26" fill="#1C1917"/><circle cx="284" cy="600" r="42" fill="none" stroke="#1C1917" stroke-width="4"/></g></g>
+<line x1="78" y1="484" x2="118" y2="524" stroke="#B3402E" stroke-width="6"/>
+<line x1="118" y1="484" x2="78" y2="524" stroke="#B3402E" stroke-width="6"/>
+<text x="84" y="748" font-family="'IBM Plex Mono', ui-monospace, monospace" font-size="14" letter-spacing="1.5" fill="#B3402E" text-anchor="start" font-weight="700">DO NOT — CROPPED</text>
+<rect x="544" y="470" width="440" height="300" fill="#FDE68A" stroke="#1C1917" stroke-width="1.5"/>
+<g opacity="0.35"><circle cx="764" cy="600" r="42" fill="#F59E0B"/><circle cx="778" cy="587" r="26" fill="#1C1917"/><circle cx="764" cy="600" r="42" fill="none" stroke="#1C1917" stroke-width="4"/></g>
+<line x1="558" y1="484" x2="598" y2="524" stroke="#B3402E" stroke-width="6"/>
+<line x1="598" y1="484" x2="558" y2="524" stroke="#B3402E" stroke-width="6"/>
+<text x="564" y="748" font-family="'IBM Plex Mono', ui-monospace, monospace" font-size="14" letter-spacing="1.5" fill="#B3402E" text-anchor="start" font-weight="700">DO NOT — LOW CONTRAST</text>
+<rect x="1024" y="470" width="440" height="300" fill="#FDE68A" stroke="#1C1917" stroke-width="1.5"/>
+<g style="filter:drop-shadow(8px 8px 4px rgba(0,0,0,0.5))"><circle cx="1244" cy="600" r="42" fill="#F59E0B"/><circle cx="1258" cy="587" r="26" fill="#1C1917"/><circle cx="1244" cy="600" r="42" fill="none" stroke="#1C1917" stroke-width="4"/></g>
+<line x1="1038" y1="484" x2="1078" y2="524" stroke="#B3402E" stroke-width="6"/>
+<line x1="1078" y1="484" x2="1038" y2="524" stroke="#B3402E" stroke-width="6"/>
+<text x="1044" y="748" font-family="'IBM Plex Mono', ui-monospace, monospace" font-size="14" letter-spacing="1.5" fill="#B3402E" text-anchor="start" font-weight="700">DO NOT — SHADOW ADDED</text>
+<text x="64" y="860" font-family="'IBM Plex Mono', ui-monospace, monospace" font-size="13" letter-spacing="1.5" fill="#78350F" text-anchor="start" font-weight="700">RULE — EVERY VIOLATION GETS THE SAME RED X. NO EXCEPTIONS, NO SOFTENING.</text>
+<text x="64" y="884" font-family="'IBM Plex Mono', ui-monospace, monospace" font-size="12" letter-spacing="1.5" fill="#57534E">SOLARUN® — ZENITH. · ONE RULE PER DIAGRAM</text>
+</svg>

@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="520" viewBox="0 0 1600 520" role="img">
+<rect width="1600" height="520" fill="#FFF7D6"/>
+<line x1="1515" y1="-31" x2="1403" y2="-72" stroke="#F59E0B" stroke-width="2" opacity="0.55"/><line x1="1524" y1="-48" x2="1422" y2="-111" stroke="#F59E0B" stroke-width="2" opacity="0.55"/><line x1="1535" y1="-63" x2="1449" y2="-146" stroke="#F59E0B" stroke-width="2" opacity="0.55"/><line x1="1550" y1="-75" x2="1483" y2="-174" stroke="#F59E0B" stroke-width="2" opacity="0.55"/><line x1="1566" y1="-83" x2="1521" y2="-195" stroke="#F59E0B" stroke-width="2" opacity="0.55"/><line x1="1584" y1="-89" x2="1564" y2="-207" stroke="#F59E0B" stroke-width="2" opacity="0.55"/><line x1="1603" y1="-90" x2="1607" y2="-210" stroke="#F59E0B" stroke-width="2" opacity="0.55"/><line x1="1622" y1="-87" x2="1651" y2="-204" stroke="#F59E0B" stroke-width="2" opacity="0.55"/><line x1="1639" y1="-81" x2="1692" y2="-189" stroke="#F59E0B" stroke-width="2" opacity="0.55"/><circle cx="1600" cy="0" r="72" fill="#F59E0B"/><circle cx="1600" cy="0" r="46" fill="#1C1917"/><line x1="0" y1="96" x2="1600" y2="96" stroke="#78350F" stroke-width="1" opacity="0.4"/>
+<text x="64" y="52" font-family="'IBM Plex Mono', ui-monospace, monospace" font-size="15" letter-spacing="1.5" fill="#78350F" text-anchor="start" font-weight="700">FIG 03.1 — BROADCAST INDEX BAR · ANATOMY</text>
+<text x="64" y="150" font-family="'IBM Plex Mono', ui-monospace, monospace" font-size="15" letter-spacing="1.5" fill="#57534E" text-anchor="start" font-weight="700">SECTION</text>
+<rect x="244" y="134" width="980" height="26" fill="#FDE68A" stroke="#1C1917" stroke-width="1.5"/>
+<rect x="244" y="134" width="260" height="26" fill="#78350F"/>
+<line x1="244" y1="126" x2="244" y2="168" stroke="#1C1917" stroke-width="1" opacity="0.5"/>
+<line x1="342" y1="126" x2="342" y2="168" stroke="#1C1917" stroke-width="1" opacity="0.5"/>
+<line x1="440" y1="126" x2="440" y2="168" stroke="#1C1917" stroke-width="1" opacity="0.5"/>
+<line x1="538" y1="126" x2="538" y2="168" stroke="#1C1917" stroke-width="1" opacity="0.5"/>
+<line x1="636" y1="126" x2="636" y2="168" stroke="#1C1917" stroke-width="1" opacity="0.5"/>
+<line x1="734" y1="126" x2="734" y2="168" stroke="#1C1917" stroke-width="1" opacity="0.5"/>
+<line x1="832" y1="126" x2="832" y2="168" stroke="#1C1917" stroke-width="1" opacity="0.5"/>
+<line x1="930" y1="126" x2="930" y2="168" stroke="#1C1917" stroke-width="1" opacity="0.5"/>
+<line x1="1028" y1="126" x2="1028" y2="168" stroke="#1C1917" stroke-width="1" opacity="0.5"/>
+<line x1="1126" y1="126" x2="1126" y2="168" stroke="#1C1917" stroke-width="1" opacity="0.5"/>
+<text x="1264" y="154" font-family="'IBM Plex Mono', ui-monospace, monospace" font-size="15" letter-spacing="1.5" fill="#1C1917" text-anchor="start" font-weight="700">00–12</text>
+<text x="64" y="260" font-family="'IBM Plex Mono', ui-monospace, monospace" font-size="15" letter-spacing="1.5" fill="#57534E" text-anchor="start" font-weight="700">PACE</text>
+<rect x="244" y="244" width="980" height="26" fill="#FDE68A" stroke="#1C1917" stroke-width="1.5"/>
+<rect x="244" y="244" width="480" height="26" fill="#78350F"/>
+<line x1="244" y1="236" x2="244" y2="278" stroke="#1C1917" stroke-width="1" opacity="0.5"/>
+<line x1="342" y1="236" x2="342" y2="278" stroke="#1C1917" stroke-width="1" opacity="0.5"/>
+<line x1="440" y1="236" x2="440" y2="278" stroke="#1C1917" stroke-width="1" opacity="0.5"/>
+<line x1="538" y1="236" x2="538" y2="278" stroke="#1C1917" stroke-width="1" opacity="0.5"/>
+<line x1="636" y1="236" x2="636" y2="278" stroke="#1C1917" stroke-width="1" opacity="0.5"/>
+<line x1="734" y1="236" x2="734" y2="278" stroke="#1C1917" stroke-width="1" opacity="0.5"/>
+<line x1="832" y1="236" x2="832" y2="278" stroke="#1C1917" stroke-width="1" opacity="0.5"/>
+<line x1="930" y1="236" x2="930" y2="278" stroke="#1C1917" stroke-width="1" opacity="0.5"/>
+<line x1="1028" y1="236" x2="1028" y2="278" stroke="#1C1917" stroke-width="1" opacity="0.5"/>
+<line x1="1126" y1="236" x2="1126" y2="278" stroke="#1C1917" stroke-width="1" opacity="0.5"/>
+<text x="1264" y="264" font-family="'IBM Plex Mono', ui-monospace, monospace" font-size="15" letter-spacing="1.5" fill="#1C1917" text-anchor="start" font-weight="700">4:32 /KM</text>
+<text x="64" y="370" font-family="'IBM Plex Mono', ui-monospace, monospace" font-size="15" letter-spacing="1.5" fill="#57534E" text-anchor="start" font-weight="700">SIGNAL</text>
+<rect x="244" y="354" width="980" height="26" fill="#FDE68A" stroke="#1C1917" stroke-width="1.5"/>
+<rect x="244" y="354" width="700" height="26" fill="#78350F"/>
+<line x1="244" y1="346" x2="244" y2="388" stroke="#1C1917" stroke-width="1" opacity="0.5"/>
+<line x1="342" y1="346" x2="342" y2="388" stroke="#1C1917" stroke-width="1" opacity="0.5"/>
+<line x1="440" y1="346" x2="440" y2="388" stroke="#1C1917" stroke-width="1" opacity="0.5"/>
+<line x1="538" y1="346" x2="538" y2="388" stroke="#1C1917" stroke-width="1" opacity="0.5"/>
+<line x1="636" y1="346" x2="636" y2="388" stroke="#1C1917" stroke-width="1" opacity="0.5"/>
+<line x1="734" y1="346" x2="734" y2="388" stroke="#1C1917" stroke-width="1" opacity="0.5"/>
+<line x1="832" y1="346" x2="832" y2="388" stroke="#1C1917" stroke-width="1" opacity="0.5"/>
+<line x1="930" y1="346" x2="930" y2="388" stroke="#1C1917" stroke-width="1" opacity="0.5"/>
+<line x1="1028" y1="346" x2="1028" y2="388" stroke="#1C1917" stroke-width="1" opacity="0.5"/>
+<line x1="1126" y1="346" x2="1126" y2="388" stroke="#1C1917" stroke-width="1" opacity="0.5"/>
+<text x="1264" y="374" font-family="'IBM Plex Mono', ui-monospace, monospace" font-size="15" letter-spacing="1.5" fill="#1C1917" text-anchor="start" font-weight="700">LIVE</text>
+<text x="64" y="480" font-family="'IBM Plex Mono', ui-monospace, monospace" font-size="13" letter-spacing="1.5" fill="#78350F" text-anchor="start" font-weight="700">RULE — ONE BAR, ONE MEASURE. TICKS EVERY 10 UNITS; THE ACCENT FILLS THE VALUE.</text>
+<text x="64" y="504" font-family="'IBM Plex Mono', ui-monospace, monospace" font-size="12" letter-spacing="1.5" fill="#57534E">SOLARUN® — ZENITH. · ONE RULE PER DIAGRAM</text>
+</svg>

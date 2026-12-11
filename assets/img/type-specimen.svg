@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900" role="img">
+<rect width="1600" height="900" fill="#FFF7D6"/>
+<line x1="1515" y1="-31" x2="1403" y2="-72" stroke="#F59E0B" stroke-width="2" opacity="0.55"/><line x1="1524" y1="-48" x2="1422" y2="-111" stroke="#F59E0B" stroke-width="2" opacity="0.55"/><line x1="1535" y1="-63" x2="1449" y2="-146" stroke="#F59E0B" stroke-width="2" opacity="0.55"/><line x1="1550" y1="-75" x2="1483" y2="-174" stroke="#F59E0B" stroke-width="2" opacity="0.55"/><line x1="1566" y1="-83" x2="1521" y2="-195" stroke="#F59E0B" stroke-width="2" opacity="0.55"/><line x1="1584" y1="-89" x2="1564" y2="-207" stroke="#F59E0B" stroke-width="2" opacity="0.55"/><line x1="1603" y1="-90" x2="1607" y2="-210" stroke="#F59E0B" stroke-width="2" opacity="0.55"/><line x1="1622" y1="-87" x2="1651" y2="-204" stroke="#F59E0B" stroke-width="2" opacity="0.55"/><line x1="1639" y1="-81" x2="1692" y2="-189" stroke="#F59E0B" stroke-width="2" opacity="0.55"/><circle cx="1600" cy="0" r="72" fill="#F59E0B"/><circle cx="1600" cy="0" r="46" fill="#1C1917"/><line x1="0" y1="96" x2="1600" y2="96" stroke="#78350F" stroke-width="1" opacity="0.4"/>
+<text x="64" y="52" font-family="'IBM Plex Mono', ui-monospace, monospace" font-size="15" letter-spacing="1.5" fill="#78350F" text-anchor="start" font-weight="700">FIG 04.1 — TYPE SPECIMEN · DISPLAY LADDER</text>
+<text x="64" y="190" font-family="'IBM Plex Mono', ui-monospace, monospace" font-size="13" letter-spacing="1.5" fill="#78350F" text-anchor="start" font-weight="700">SORA 900</text>
+<text x="64" y="268" font-family="'IBM Plex Mono', ui-monospace, monospace" font-size="84" letter-spacing="0.5" fill="#1C1917" text-anchor="start" font-weight="700">SOLARUN Aa</text>
+<line x1="64" y1="294" x2="1536" y2="294" stroke="#1C1917" stroke-width="1" opacity="0.25"/>
+<text x="64" y="340" font-family="'IBM Plex Mono', ui-monospace, monospace" font-size="13" letter-spacing="1.5" fill="#78350F" text-anchor="start" font-weight="700">SORA 700</text>
+<text x="64" y="418" font-family="'IBM Plex Mono', ui-monospace, monospace" font-size="56" letter-spacing="0.5" fill="#1C1917" text-anchor="start" font-weight="700">Tempo Aa</text>
+<line x1="64" y1="444" x2="1536" y2="444" stroke="#1C1917" stroke-width="1" opacity="0.25"/>
+<text x="64" y="490" font-family="'IBM Plex Mono', ui-monospace, monospace" font-size="13" letter-spacing="1.5" fill="#78350F" text-anchor="start" font-weight="700">SORA 400</text>
+<text x="64" y="568" font-family="'IBM Plex Mono', ui-monospace, monospace" font-size="34" letter-spacing="0.5" fill="#1C1917" text-anchor="start" font-weight="400">Body copy — the quick brown fox runs the ridge at dawn.</text>
+<line x1="64" y1="594" x2="1536" y2="594" stroke="#1C1917" stroke-width="1" opacity="0.25"/>
+<text x="64" y="640" font-family="'IBM Plex Mono', ui-monospace, monospace" font-size="13" letter-spacing="1.5" fill="#78350F" text-anchor="start" font-weight="700">IBM PLEX MONO 600</text>
+<text x="64" y="718" font-family="'IBM Plex Mono', ui-monospace, monospace" font-size="22" letter-spacing="0.5" fill="#1C1917" text-anchor="start" font-weight="400">DATA 00:42:17 · KM 042 · 4:32/KM</text>
+<line x1="64" y1="744" x2="1536" y2="744" stroke="#1C1917" stroke-width="1" opacity="0.25"/>
+<text x="64" y="860" font-family="'IBM Plex Mono', ui-monospace, monospace" font-size="13" letter-spacing="1.5" fill="#78350F" text-anchor="start" font-weight="700">RULE — DISPLAY SHOUTS, BODY EXPLAINS, MONO MEASURES. NEVER SWAP THE JOBS.</text>
+<text x="64" y="884" font-family="'IBM Plex Mono', ui-monospace, monospace" font-size="12" letter-spacing="1.5" fill="#57534E">SOLARUN® — ZENITH. · ONE RULE PER DIAGRAM</text>
+</svg>
